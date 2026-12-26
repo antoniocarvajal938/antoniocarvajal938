@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/banner.svg" width="100%" alt="Antonio Carvajal. QA Engineer, Test Automation, Mobile Developer">
+  <img src="assets/banner.svg" width="100%" alt="Antonio Carvajal. QA Engineer, Test Automation, Mobile &amp; Web Developer">
 </p>
 
 <p>

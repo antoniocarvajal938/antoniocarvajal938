@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 372" role="img" aria-labelledby="t d">
 <title id="t">Antonio Carvajal</title>
-<desc id="d">QA Engineer, Test Automation, Mobile Developer</desc>
+<desc id="d">QA Engineer, Test Automation, Mobile &amp; Web Developer</desc>
 <defs>
 <clipPath id="cap"><path d="M-10 0H100V84H-10Z"/></clipPath>
 <clipPath id="card"><rect width="1000" height="372" rx="14"/></clipPath>
@@ -36,5 +36,5 @@
 </g>
 <g class="pass"><path d="M742 217l5 5 10-11" fill="none" stroke="#f97316" stroke-width="2.5"/><text x="767" y="223" fill="#a8a29e">1 passed</text></g>
 </g>
-<text x="56" y="325" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" font-weight="500" fill="#d6d3d1">QA Engineer<tspan fill="#f97316" dx="11">·</tspan><tspan dx="11">Test Automation</tspan><tspan fill="#f97316" dx="11">·</tspan><tspan dx="11">Mobile Developer</tspan></text>
+<text x="56" y="325" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" font-weight="500" fill="#d6d3d1">QA Engineer<tspan fill="#f97316" dx="11">·</tspan><tspan dx="11">Test Automation</tspan><tspan fill="#f97316" dx="11">·</tspan><tspan dx="11">Mobile &amp; Web Developer</tspan></text>
 </svg>
