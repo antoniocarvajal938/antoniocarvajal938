@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 372" role="img" aria-labelledby="t d">
+<title id="t">Antonio Carvajal</title>
+<desc id="d">QA Engineer, Test Automation, Mobile Developer</desc>
+<defs>
+<clipPath id="cap"><path d="M-10 0H100V84H-10Z"/></clipPath>
+<clipPath id="card"><rect width="1000" height="372" rx="14"/></clipPath>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse" x="16" y="13"><path d="M40 0H0V40" fill="none" stroke="#f97316" stroke-opacity=".26"/></pattern>
+<linearGradient id="fade" x1=".35" x2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<mask id="m"><rect width="1000" height="372" fill="url(#fade)"/></mask>
+</defs>
+<style>
+/* Base state = final state, so it still reads well where animation is off. */
+.fail{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+.bug{animation:drop 9s 2 both}.fail{animation:fail 9s 2 both}.pass{animation:pass 9s 2 both}
+}
+@keyframes drop{0%,40%{transform:translateY(14px)}44%,100%{transform:none}}
+@keyframes fail{0%,3%{opacity:0}6%,40%{opacity:1}43%,100%{opacity:0}}
+@keyframes pass{0%,43%{opacity:0}47%,100%{opacity:1}}
+</style>
+<g clip-path="url(#card)">
+<rect width="1000" height="372" fill="#0b0a09"/>
+<rect width="1000" height="372" fill="url(#grid)" mask="url(#m)"/>
+</g>
+<rect x=".5" y=".5" width="999" height="371" rx="13.5" fill="none" stroke="#2b2724"/>
+<g fill="none" stroke="#fafafa" stroke-width="14" stroke-miterlimit="10">
+<g transform="translate(56 54) scale(1.1)"><g transform="translate(0)"><g clip-path="url(#cap)"><path d="M5 94 37-4 69 94M18 60H56"/></g></g><g transform="translate(85)"><g clip-path="url(#cap)"><path d="M7 0V84M57 0V84"/><path d="M0 0H17L64 84H47Z" fill="#fafafa" stroke="none"/></g></g><g transform="translate(160)"><g clip-path="url(#cap)"><path d="M0 7H62M31 7V84"/></g></g><g transform="translate(227)"><g clip-path="url(#cap)"><circle cx="42" cy="42" r="35"/></g></g><g transform="translate(326)"><g clip-path="url(#cap)"><path d="M7 0V84M57 0V84"/><path d="M0 0H17L64 84H47Z" fill="#fafafa" stroke="none"/></g></g><g transform="translate(405)"><g clip-path="url(#cap)"><path d="M7 0V84"/></g></g><g transform="translate(434)"><g clip-path="url(#cap)"><circle cx="42" cy="42" r="35"/></g></g></g>
+<g transform="translate(56 170) scale(1.1)"><g transform="translate(0)"><g clip-path="url(#cap)"><path d="M66.7 17.3A35 35 0 1 0 66.7 66.7"/></g></g><g transform="translate(73)"><g clip-path="url(#cap)"><path d="M5 94 37-4 69 94M18 60H56"/></g></g><g transform="translate(158)"><g clip-path="url(#cap)"><path d="M7 84V7H35A20.5 20.5 0 0 1 35 48H7M31 46 57 92"/></g></g><g transform="translate(224)"><g clip-path="url(#cap)"><path d="M5-10 37 88 69-10"/></g></g><g transform="translate(285)"><g clip-path="url(#cap)"><path d="M5 94 37-4 69 94M18 60H56"/></g></g><g transform="translate(363)"><g clip-path="url(#cap)"><path d="M43 0V57A18 20 0 0 1 7 57V53"/></g></g><g transform="translate(421)"><g clip-path="url(#cap)"><path d="M5 94 37-4 69 94M18 60H56"/></g></g></g>
+<g class="bug" stroke="#f97316"><g transform="translate(56 170) scale(1.1)"><g transform="translate(506)"><g clip-path="url(#cap)"><path d="M7 0V77H52"/></g></g></g></g>
+</g>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="17">
+<g class="fail">
+<g fill="none" stroke="#f97316" stroke-width="1.5"><rect x="603.6" y="175" width="75.2" height="110.4" stroke-dasharray="5 4"/><path d="M678.8000000000001 216H728"/></g>
+<text x="742" y="211" fill="#a8a29e">Expected: 0px</text>
+<text x="742" y="235" fill="#fb923c">Received: 14px</text>
+</g>
+<g class="pass"><path d="M742 217l5 5 10-11" fill="none" stroke="#f97316" stroke-width="2.5"/><text x="767" y="223" fill="#a8a29e">1 passed</text></g>
+</g>
+<text x="56" y="325" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" font-weight="500" fill="#d6d3d1">QA Engineer<tspan fill="#f97316" dx="11">·</tspan><tspan dx="11">Test Automation</tspan><tspan fill="#f97316" dx="11">·</tspan><tspan dx="11">Mobile Developer</tspan></text>
+</svg>

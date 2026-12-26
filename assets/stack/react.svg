@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="97" height="44" viewBox="0 0 97 44" role="img" aria-label="React">
+<rect x=".5" y=".5" width="96" height="37" rx="8.5" fill="#0b0a09" stroke="#2b2724"/>
+<g transform="translate(13 9.5) scale(.79)" fill="none" stroke="#f97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="12" rx="10.5" ry="4" transform="rotate(0 12 12)"/><ellipse cx="12" cy="12" rx="10.5" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10.5" ry="4" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.9" fill="#f97316" stroke="none"/></g>
+<text x="42" y="24.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="500" fill="#e7e5e4" textLength="41" lengthAdjust="spacingAndGlyphs">React</text>
+</svg>

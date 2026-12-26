@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="105" height="44" viewBox="0 0 105 44" role="img" aria-label="Docker">
+<rect x=".5" y=".5" width="104" height="37" rx="8.5" fill="#0b0a09" stroke="#2b2724"/>
+<g transform="translate(13 9.5) scale(.79)" fill="none" stroke="#f97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 13H19c1.5 0 2.7-.6 3.5-1.8M1.5 13c0 4.8 3 7.5 7.7 7.5 5.3 0 8.6-2.7 10-7.5"/><rect x="4" y="9" width="2.6" height="2.6" fill="#f97316" stroke="none"/><rect x="8" y="9" width="2.6" height="2.6" fill="#f97316" stroke="none"/><rect x="12" y="9" width="2.6" height="2.6" fill="#f97316" stroke="none"/><rect x="8" y="5" width="2.6" height="2.6" fill="#f97316" stroke="none"/><rect x="12" y="5" width="2.6" height="2.6" fill="#f97316" stroke="none"/></g>
+<text x="42" y="24.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="500" fill="#e7e5e4" textLength="49" lengthAdjust="spacingAndGlyphs">Docker</text>
+</svg>

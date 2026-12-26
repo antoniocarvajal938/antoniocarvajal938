@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="189" height="44" viewBox="0 0 189 44" role="img" aria-label="Kotlin Multiplatform">
+<rect x=".5" y=".5" width="188" height="37" rx="8.5" fill="#0b0a09" stroke="#2b2724"/>
+<g transform="translate(13 9.5) scale(.79)" fill="none" stroke="#f97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 10h-9V1h9L12 5.5Z" fill="#f97316" stroke="none"/><path d="M12 10v2.5M6 15v-2.5h12V15"/><rect x="2.5" y="15" width="7" height="7" rx="1.2"/><rect x="14.5" y="15" width="7" height="7" rx="1.2"/></g>
+<text x="42" y="24.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="500" fill="#e7e5e4" textLength="133" lengthAdjust="spacingAndGlyphs">Kotlin Multiplatform</text>
+</svg>
